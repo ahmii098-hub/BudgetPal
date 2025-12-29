@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-image: url('Background.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  height: 100vh; 
+}
+
+p.text-center.mt-4 {
+  color: rgba(255, 255, 255, 0.9) !important;
+  font-size: 1.0625rem;
+  font-weight: 400;
+  margin-top: 2rem !important;
+  text-align: center;
+  position: relative;
+  z-index: 1;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+  letter-spacing: 0.3px;
+}
+
+a.text-blue-600 {
+  color: rgba(147, 197, 253, 1) !important; 
+  font-weight: 700 !important;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  position: relative;
+  text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+  padding: 0 0.25rem;
+}
+
+a.text-blue-600:hover {
+  color: rgba(191, 219, 254, 1) !important;
+  text-decoration: underline;
+  text-shadow: 
+    0 0 10px rgba(147, 197, 253, 0.8),
+    1px 1px 4px rgba(0, 0, 0, 0.5);
+  text-decoration-color: rgba(147, 197, 253, 0.8);
+  text-underline-offset: 3px;
+}
+
+a.text-blue-600:active {
+  color: rgba(96, 165, 250, 1) !important;
+  transform: scale(0.98);
+}
+
+a.text-blue-600.hover\:underline {
+  position: relative;
+  text-decoration: none !important;
+}
+
+a.text-blue-600.hover\:underline::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: linear-gradient(90deg, 
+    rgba(147, 197, 253, 0.8), 
+    rgba(191, 219, 254, 1)
+  );
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+a.text-blue-600.hover\:underline:hover::after {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  p.text-center.mt-4 {
+    font-size: 1rem;
+    margin-top: 1.75rem !important;
+  }
+}
+
+@media (max-width: 640px) {
+  p.text-center.mt-4 {
+    font-size: 0.9375rem;
+    margin-top: 1.5rem !important;
+    letter-spacing: 0.2px;
+  }
+  
+  a.text-blue-600 {
+    font-weight: 600 !important;
+  }
+}
+
+@media (max-width: 480px) {
+  p.text-center.mt-4 {
+    font-size: 0.875rem;
+    margin-top: 1.25rem !important;
+  }
+  
+  a.text-blue-600 {
+    padding: 0.125rem 0.25rem;
+  }
+}
